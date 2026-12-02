@@ -1,0 +1,5 @@
+﻿model,val_acc,val_macro_f1,test_acc,test_macro_f1,params,setting
+Majority,0.58,0.3670886075949367,0.552,0.3556701030927835,0,always 0
+A (Word Overlap),0.538,0.5105055883945325,0.543,0.477525597815897,0,Jaccard threshold=0.69
+B (Siamese GRU h=64),0.5675,0.5616523325290202,0.535,0.523094531894207,3953750,"emb=100, hidden=64, dropout=0.2, lr=0.001, min_freq=2"
+C (Siamese GRU h=128),0.574,0.5734160065129161,0.5625,0.5603146539085891,4059542,"emb=100, hidden=128, dropout=0.2, lr=0.001, min_freq=2"

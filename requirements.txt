@@ -1,0 +1,8 @@
+torch==2.5.1
+datasets
+kiwipiepy
+scikit-learn
+pandas
+numpy
+matplotlib
+jupyter
