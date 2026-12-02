@@ -1,0 +1,19 @@
+# 원본·인코딩 데이터 (Hugging Face에서 다시 다운로드 가능)
+data/paws_x_ko/
+data/paws_x_ko_encoded/
+
+# 학습된 모델 가중치 (paws_models.py로 재학습 가능)
+models/*.pt
+
+# 가상환경 / 캐시
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / 편집기
+.DS_Store
+Thumbs.db
+.vscode/
